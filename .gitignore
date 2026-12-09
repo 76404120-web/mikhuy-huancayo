@@ -1,0 +1,7 @@
+﻿# Dependencias y archivos sensibles
+node_modules/
+.env
+backend/.env
+frontend/dist/
+*.log
+.DS_Store
